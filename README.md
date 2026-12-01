@@ -44,7 +44,7 @@
 | **Sitio de parque de diversiones** 🔒 | Tema WordPress propio, sin constructores visuales. Mapa interactivo con video por zona y compra de entradas con fecha de visita obligatoria. | WordPress · WooCommerce · PHP · JavaScript |
 | **Cotizador de alquiler de equipos** 🔒 | Reemplazó las cotizaciones en Excel con un sistema de clientes, productos por categoría y cotizaciones. CI/CD a cPanel. | Laravel 11 · PHP 8.2 · MySQL · Tailwind |
 
-**Otros:** mesa de ayuda interna con tickets y evidencias (PHP 8.3) · sistema de asistencia (Laravel) · [app Android para un spa](https://github.com/JoaquinAlbertoVO/RomisSpa_Movil) (Kotlin) · [plataforma de cursos con aula virtual](https://github.com/JoaquinAlbertoVO/CARRITO_ICC) (PHP)
+**Otros:** mesa de ayuda interna con tickets y evidencias (PHP 8.3) · sistema de asistencia (Laravel) · [app Android para un spa](https://github.com/JoaquinAlbertoVO/RomisSpa_Movil) (Kotlin) · plataforma de cursos con aula virtual y certificados con QR 🔒 (PHP)
 
 ---
 
